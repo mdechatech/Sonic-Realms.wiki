@@ -24,8 +24,11 @@ These things are what allow you to make loops, multiple paths, and other nifty s
 Add a path switcher through **GameObject > Hedgehog > Special > Path Switcher**
 
 Put your terrain on two different layers. We'll call them "Terrain 1" and "Terrain 2".
+
 Set **"If Terrain Mask Has"** to "Terrain 1".
+
 Set **"Add Layers"** to "Terrain 2".
+
 Set **"Remove Layers"** to "Terrain 1".
 
 Congratulations! your player will now collide with "Terrain 2" when it hits the path switcher.

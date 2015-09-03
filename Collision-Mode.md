@@ -9,16 +9,16 @@ The **Path Switcher** also requires a Collision Mode. Make sure that your path s
 The controller will collide with all game objects whose layers fit in a **layer mask**.
 
 * Pros
- * The fastest method, by far
+ * The fastest method
+ * Interface is a bit simpler
 * Cons
- * Limited to 32 layers
+ * **Limited to 32 layers**
  * Scenes must be kept in the same project
 
 #### CollisionMode.Tags
 The controller will collide with all game objects whose tags are contained in a **tag list** (just an array of strings).
 
 * Pros
- * Easiest to work with
  * No limit on the number of tags (well, unless you consider 10,000 a limit)
 * Cons
  * Scenes must be kept in the same project

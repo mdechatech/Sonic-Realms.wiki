@@ -59,6 +59,6 @@ Symbol | Purpose
 
 A short example for `ReactiveArea` can be found in [`BoostPad`](https://github.com/mdechatech/Sonic-Realms/blob/master/Assets/Scripts/SonicRealms/Level/Objects/BoostPad.cs).
 
-An short example of how `ReactivePlatform`'s `IsSolid` can be used can be found in [`Ledge`](https://github.com/mdechatech/Sonic-Realms/blob/master/Assets/Scripts/SonicRealms/Level/Platforms/Ledge.cs); for an example of how callbacks can be used, see [`ConveyorBelt`](https://github.com/mdechatech/Sonic-Realms/blob/master/Assets/Scripts/SonicRealms/Level/Platforms/ConveyorBelt.cs).
+A short example of how `ReactivePlatform`'s `IsSolid` can be used can be found in [`Ledge`](https://github.com/mdechatech/Sonic-Realms/blob/master/Assets/Scripts/SonicRealms/Level/Platforms/Ledge.cs); for an example of how callbacks can be used, see [`ConveyorBelt`](https://github.com/mdechatech/Sonic-Realms/blob/master/Assets/Scripts/SonicRealms/Level/Platforms/ConveyorBelt.cs).
 
 A short example of `ReactiveObject` can be found in [`HurtPlayer`](https://github.com/mdechatech/Sonic-Realms/blob/master/Assets/Scripts/SonicRealms/Level/Effects/HurtPlayer.cs).

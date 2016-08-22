@@ -59,3 +59,9 @@ Typically, `Available` will check for physics conditions, such as whether the pl
 `ShouldPerform` should then check for player input. The idea is that if a move is available, then the current situation makes it performable and it only needs player input to be performed.
 
 It's strongly recommended that move logic is contained within these lifecycle methods and properties. It's perfectly safe, however, to use `Start()`, `Update()` for other stuff such as visual effects.
+
+##Examples
+
+The [`Push`](https://github.com/mdechatech/Sonic-Realms/blob/master/Assets/Scripts/SonicRealms/Core/Moves/Push.cs) move is a good example of how `Available`, `ShouldPerform`, and `ShouldEnd` might be implemented.
+
+The [`Spindash`](https://github.com/mdechatech/Sonic-Realms/blob/master/Assets/Scripts/SonicRealms/Core/Moves/Spindash.cs) move is a good example of what might go on while a move is active.

@@ -25,4 +25,7 @@ Symbol | Purpose
 `bool ShouldEnd` | While active, the move is ended if this property returns true.
 `OnManagerRemove()` | Called when the move manager removes the move. You'll only need to override this if the move is part of a temporary powerup, or manipulated with some sort of voodoo.
 
+Typically, `Available` will check for physics conditions, such as whether the player is on the ground.
+`ShouldPerform` should then check for player input. The idea is that if a move is available, then the current situation makes it performable and it only needs player input to be performed.
+
 It's strongly recommended that move logic is contained within these lifecycle methods and properties. It's perfectly safe, however, to use `Start()`, `Update()` for other stuff such as visual effects.

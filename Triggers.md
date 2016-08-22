@@ -22,7 +22,7 @@ Examples: moving platforms, springs, conveyor belts, water surfaces, item boxes
 
 Area triggers are for large, non-solid objects that the player can enter.
 
-Examples: water, invisible walls
+Examples: water, boost pad
 
 ####Object
 

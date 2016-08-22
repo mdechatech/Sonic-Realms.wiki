@@ -32,7 +32,7 @@ Symbol | Purpose
 ######Modifiers
 Symbol | Purpose
 --- | ---
-`bool IsInside(Hitbox hitbox)` | Determine if the given `hitbox` is inside the area. If it is, the trigger will send out area events for it.
+`bool IsInside(Hitbox hitbox)` | Determine if the given `hitbox` is inside the area. If it is, the trigger will send out area events for it. The trigger already knows the player and the area are colliding when this is called, so there's no need for collision logic here - only super special conditions belong in the method.
 
 ######Callbacks
 Symbol | Purpose

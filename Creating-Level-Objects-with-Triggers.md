@@ -35,3 +35,9 @@ Examples: give rings, hurt/kill player, set gravity, switch collision layer
 Attack triggers are extensions of area triggers, used for attackable objects.
 
 Examples: badniks, item boxes (in conjunction with platform triggers)
+
+##Trigger Listeners
+
+Listeners are just components that do something in response to a trigger event. Moving platforms, springs, item boxes, etc. are all listeners that subscribe to the appropriate trigger for events.
+
+When you add a listener to a game object, the appropriate trigger is added to the game object as well.

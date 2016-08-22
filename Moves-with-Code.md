@@ -65,4 +65,4 @@ It's strongly recommended that move logic is contained within these lifecycle me
 
 The [`Push`](https://github.com/mdechatech/Sonic-Realms/blob/master/Assets/Scripts/SonicRealms/Core/Moves/Push.cs) move is a good example of how `Available`, `ShouldPerform`, and `ShouldEnd` might be implemented.
 
-The [`Spindash`](https://github.com/mdechatech/Sonic-Realms/blob/master/Assets/Scripts/SonicRealms/Core/Moves/Spindash.cs) move is a good example of what might go on while a move is active.
+The [`Spindash`](https://github.com/mdechatech/Sonic-Realms/blob/master/Assets/Scripts/SonicRealms/Core/Moves/Spindash.cs) move is a good example of what might go on in the `OnActive...` methods.

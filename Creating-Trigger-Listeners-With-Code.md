@@ -29,7 +29,7 @@ Symbol | Purpose
 `void OnSurfaceExit(TerrainCastHit hit)` | Called when a player stops standing on the platform's surface.
 
 ####ReactiveArea
-######Decorators
+######Modifiers
 Symbol | Purpose
 --- | ---
 `bool IsInside(Hitbox hitbox)` | Determine if the given `hitbox` is inside the area. If it is, the trigger will send out area events for it.

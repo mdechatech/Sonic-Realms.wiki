@@ -1,6 +1,6 @@
 ##MoveManager
 
-The `MoveManager` is a layered finite state machine much like Unity's Mecanim, holding `Move`s as states. Rather than the manager defining transitions, the moves themselves decide when they should be performed, stopped, or even if they should force a different move to be performed.
+The [`MoveManager`](https://github.com/mdechatech/Sonic-Realms/blob/master/Assets/Scripts/SonicRealms/Core/Moves/MoveManager.cs) is a layered finite state machine much like Unity's Mecanim, holding [`Move`](https://github.com/mdechatech/Sonic-Realms/blob/master/Assets/Scripts/SonicRealms/Core/Moves/Move.cs)s as states. Rather than the manager defining transitions, the moves themselves decide when they should be performed, stopped, or even if they should force a different move to be performed.
 
 ####MoveLayer
 Each layer in the `MoveManager` is defined by the `MoveLayer` enum. Only one move can be active in one layer at any time. If a move is performed and its layer has an active move, the active move is instantly ended and replaced by the new one.
@@ -28,6 +28,7 @@ Symbol | Purpose
 --- | ---
 `Move.State CurrentState` | A move has three possible states: `Unavailable`, `Available`, and `Active`.
 `MoveLayer Layer` | The move's layer. Override this property to set it.
+`HedgehogController Controller` | If the move has a manager, a reference to the player that owns it.
 
 ######Control
 

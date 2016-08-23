@@ -4,7 +4,7 @@ Triggers can be used whenever you want something in the level to react to someth
 
 Here's the general idea:
 
-1. When HedgehogController (the component that controls the player) interacts with a level object, it lets any triggers attached to it know that they've been activated.
+1. When the player interacts with a level object, it lets any triggers attached to it know that they've been activated.
 2. Trigger components send out a signal saying they've been activated, which can be picked up by any components on the level object or any of its parents.
 3. Listener (also called Reactive) components receive the signal and then modify themselves, other level objects, and/or the player in response.
 

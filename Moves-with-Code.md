@@ -47,7 +47,7 @@ While a move is in a move manager, it has various overridable methods and proper
 Symbol | Purpose
 --- | ---
 `OnManagerAdd()` | Use this for initialization. Called when the move is first added to a manager.
-`bool Available` | While unavailable, the move becomes available if this property returns true.
+`bool Available` | While unavailable, the move becomes available if this property returns true. By default, this property always returns true.
 `bool ShouldPerform` | While available, the move is performed if this property returns true.
 `OnActiveEnter()` | Called when the move starts being active.
 `OnActiveUpdate()` | Called on every `Update` while the move is active.

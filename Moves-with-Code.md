@@ -14,7 +14,7 @@ Below are the most useful methods and properties in `Move` and `MoveManager`.
 
 Symbol | Purpose
 --- | ---
-`Move Get(MoveLayer layer)` | Returns the active move in given the move layer.
+`Move Get(MoveLayer layer)` | Returns the active move in the move layer.
 `this[MoveLayer layer]` | Same as the above. An example call would be `MoveManager[MoveLayer.Control]`.
 `Move Get<TMove>()` | Returns the move of the given type, if any.
 `bool IsActive<TMove>()`, `bool IsAvailable<TMove>()`, `bool End<TMove>()` | Self-explanatory
